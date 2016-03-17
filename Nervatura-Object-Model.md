@@ -34,3 +34,32 @@ Through the **FIELDVALUE** object every defined feature of components of all obj
 **Extended, generally time and interval bound object features.** With the help of events we can make the static features of an object into dynamic so the feature of a given component is able to take various values at different times. An event can also be valid for a period of time, so having a start and an end date. Optional number of supplementary data of a given object can be attached to it as well as it can be grouped.
 
 We can manage the events through the **EVENT** object. Beside the base object we can also assign events to projects.
+
+####Transaction
+Transaction **is such a sort of event to which at least two base objects are joined.**
+
+An event is always attached to a given object. As a further event feature another base object can be granted but it's just an optional additional data in this case.
+In the transactions the relation between the base objects is an indispensable and essential component of the given event. The transaction doesn’t belong to any of the base objects but the base objects are joined to a transaction. From these some base objects might be optional components but at least two should be indispensable part of it.
+
+The most common object pair is the customer and product relationship (e.g.: offer, order, invoice) but any other combination is also possible, for example product-place (stock management), customer-tool (rental), employee-customer (worksheet) etc.
+
+We can link additional data to transactions just as to events, but in contrary to events, here we don’t use the features of the linked base object but we can declare own, additional data. Transactions can also be linked to each other or can "originate" from each other, for instance offer -> order -> inventory move -> invoice.
+
+The object of transactions is the **TRANS** which contains the main data of transactions as well as the single object relations. **ITEM** object contains PRODUCT lines linked to transactions, **PAYMENT** object contains financial settlements, **MOVEMENT** object contains warehouse and device movements.
+
+####Relations
+There are several options to link single objects. Usually the object has the possibility of applying the one to one relation by default, if it is required so by its type. In case of need the additional data pointing to the proper type of object can also be generated at any time.
+For example we can set a customer type feature for CUSTOMER object wherewith we can link a given customer to another customer. With the same method one to many relations can also be set, so in this case we can also link our customer to some other customers. 
+
+If any linked customer is also linked to an other customer it results in a many to many relation.
+**LINK** object can also be used to set relations to objects. This way two objects can be linked without giving further object features.
+
+####Group settings
+Several options are available for grouping the objects. Using supplementary data, further to data storage opportunities allows also grouping to a certain degree.
+
+In the **GROUPS** object we can create groups by object types. If needed, further features can be defined for these groups. These can then be used for assignments of pre-defined values on a given object (for example type options), but through LINK object can also be used for creating classical one to many groups (for example customer of product groups).
+
+Actually the **PROJECT** object can be applicable as the extension of GROUPS object. Surely it is possible to set additional data features here as well but at PROJECT object temporal extension is also possible, just like it is in case of events vs. features. Optionally it can have start or end date, we can also link it to customers or places. Projects can also have their own events as well as any transaction can be linked to them.
+
+####Complex data types
+
