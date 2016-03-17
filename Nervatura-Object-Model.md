@@ -18,3 +18,19 @@ Such **pre-defined functional roles** which can have any type of attributions, e
 **PRODUCT** - all raw materials, semi-finished and end-products that are related to our activity (as customer or vendor), produced by us as a manufacturer or offered as service
 
 **TOOL, EMPLOYEE, PLACE** resources which are available for executing the activity and they contribute to it. These can be human resources (EMPLOYEE), material devices, tools, machines (TOOL) or financial, potentially infrastructural conditions such as warehouses, bank account, petty cash (PLACE)
+
+####Features
+All data that **describes a given object**, we want to attach to it as information. Some of them are pre-defined but further ones can freely be defined for any of the objects.
+
+_When using the Nervatura Data Interface (NDI) a feature of an object which has not existed before- is automatically generated when the first value is given. If we create a new feature in this way then its type is unidentifiable thus it will be automatically text. However by defining the exact type of certain features, we could easily ensure that the stored data is correct._
+
+By using the **DEFFIELD** object we can define data storage features for other objects. Besides the classical data types (bool, integer, float, date, string, notes) these can contain list of values (valuelist), url links (urlink) or references to concrete components of other objects (customer, product, tool, employee, etc.).
+
+_When using NDI, values of features defined in this way can be set in the object component with the name of the feature and can be queried as well._
+
+Through the **FIELDVALUE** object every defined feature of components of all objects can be queried.
+
+####Events
+**Extended, generally time and interval bound object features.** With the help of events we can make the static features of an object into dynamic so the feature of a given component is able to take various values at different times. An event can also be valid for a period of time, so having a start and an end date. Optional number of supplementary data of a given object can be attached to it as well as it can be grouped.
+
+We can manage the events through the **EVENT** object. Beside the base object we can also assign events to projects.
