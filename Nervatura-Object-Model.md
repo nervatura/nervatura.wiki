@@ -1,6 +1,3 @@
-Nervatura Object Model
-======================
-
 ###Overview
 General data model, which can store all information generated during the operation of a classic organization. This includes all manufacturer, retailer and service companies (or government units) which operation can be defined and described within a **GOODS** (we want to sell or we supply) – **CLIENT** (we work for) - **RESOURCE** (we possess for the task) triangle.
 
