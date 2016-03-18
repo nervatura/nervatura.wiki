@@ -9,4 +9,4 @@ The project consists of several sub-projects which are all based on Nervatura’
 * Client- and server-side data reporting
 * and other documents, resources, sample code and demo programs
 
-The developments are open-source projects - except some dedicated applications - and can be used freely under the scope of <a href="http://www.gnu.org/licenses/lgpl.html" target="_blank">LGPLv3 License</a>.
+The development are open-source project and can be used freely under the scope of <a href="http://www.gnu.org/licenses/lgpl.html" target="_blank">LGPLv3 License</a>.
