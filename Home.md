@@ -5,7 +5,7 @@ The project consists of several sub-projects which are all based on Nervatura’
 * [Object Model](https://github.com/nervatura/nervatura/wiki/Nervatura-Object-Model-%28NOM%29)
 * [Application Server and Admin GUI](https://github.com/nervatura/nervatura/wiki/Application-Server-and-Admin-GUI-%28NAS%29)
 * [Data Interface](https://github.com/nervatura/nervatura/wiki/Nervatura-Data-Interface-%28NDI%29)
-* Programming Interface
+* [Programming Interface](https://github.com/nervatura/nervatura/wiki/Nervatura-Programming-Interface-%28NPI%29)
 * Client- and server-side data reporting
 * and other documents, resources, sample code and demo programs
 
