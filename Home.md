@@ -1,1 +1,12 @@
-Welcome to the nervatura wiki!
+The purpose of **Nervatura Framework** is to develop such data model, tools and knowledge database which allows to build safe and flexible management solutions quickly and at low cost.
+
+The project consists of several sub-projects which are all based on Nervatura’s own object model and intended to support its use for various applications. The Nervatura Project includes:
+
+* [Object Model](https://github.com/nervatura/nervatura/wiki/Nervatura-Object-Model-%28NOM%29)
+* Application Server and Admin GUI
+* [Data Interface](https://github.com/nervatura/nervatura/wiki/Nervatura-Data-Interface-%28NDI%29)
+* Programming Interface
+* Client- and server-side data reporting
+* and other documents, resources, sample code and demo programs
+
+The developments are open-source projects - except some dedicated applications - and can be used freely under the scope of <a href="http://www.gnu.org/licenses/lgpl.html" target="_blank">LGPLv3 License</a>.
