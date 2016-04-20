@@ -10,3 +10,5 @@ The project consists of several sub-projects which are all based on Nervatura’
 * and other documents, resources, sample code and demo programs
 
 The development are open-source project and can be used freely under the scope of <a href="http://www.gnu.org/licenses/lgpl.html" target="_blank">LGPLv3 License</a>.
+
+See more <a href="https://rawgit.com/nervatura/nervatura/master/views/default/licenses_text.html" target="_blank">Nervatura Framework License Agreement</a>
