@@ -1,6 +1,6 @@
 The purpose of **Nervatura Framework** is to develop such data model, tools and knowledge database which allows to build safe and flexible management solutions quickly and at low cost.
 
-The project consists of several sub-projects which are all based on Nervatura’s own object model and intended to support its use for various applications. The Nervatura Project includes:
+The project consists of several sub-projects which are all based on Nervatura’s own object model and intended to support its use for various applications. The Nervatura Framework includes:
 
 * [Object Model](https://github.com/nervatura/nervatura/wiki/Nervatura-Object-Model-%28NOM%29)
 * [Application Server and Admin GUI](https://github.com/nervatura/nervatura/wiki/Application-Server-and-Admin-GUI-%28NAS%29)
