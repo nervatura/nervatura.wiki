@@ -1,8 +1,15 @@
-The purpose of **Nervatura Framework** is to develop such data model, tools and knowledge database which allows to build safe and flexible management solutions quickly and at low cost.
+Nervatura is an open source business management framework. It can handle any type of business related information, starting from customer details, up to shipping, stock or payment information.
 
-The project consists of several sub-projects which are all based on Nervatura’s own object model and intended to support its use for various applications. The Nervatura Framework includes:
+The framework is based on Nervatura [Object Model](https://github.com/nervatura/nervatura/wiki/Nervatura-Object-Model-%28NOM%29) specification. The main aspects of its design were:
 
-* [Object Model](https://github.com/nervatura/nervatura/wiki/Nervatura-Object-Model-%28NOM%29)
+* simple and transparent structure
+* capability of storing different data types of an average company
+* effective, easily expandable and secure data storage
+* any database types
+* well documented, easy data management
+
+The Nervatura Framework is a freely available and free of charge solution. Its main parts are the following:
+
 * [Application Server and Admin GUI](https://github.com/nervatura/nervatura/wiki/Application-Server-and-Admin-GUI-%28NAS%29)
 * [Data Interface](https://github.com/nervatura/nervatura/wiki/Nervatura-Data-Interface-%28NDI%29)
 * [Programming Interface](https://github.com/nervatura/nervatura/wiki/Nervatura-Programming-Interface-%28NPI%29)
