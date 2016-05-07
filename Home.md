@@ -5,7 +5,7 @@ The framework is based on Nervatura [Object Model](https://github.com/nervatura/
 * simple and transparent structure
 * capability of storing different data types of an average company
 * effective, easily expandable and secure data storage
-* any database types
+* support of several database types
 * well documented, easy data management
 
 The Nervatura Framework is a freely available and free of charge solution. Its main parts are the following:
@@ -16,6 +16,6 @@ The Nervatura Framework is a freely available and free of charge solution. Its m
 * [Client- and server-side data reporting](https://github.com/nervatura/nervatura/wiki/Nervatura-Report-%28NDR%29)
 * and other documents, resources, sample code and demo programs
 
-The development are open-source project and can be used freely under the scope of <a href="http://www.gnu.org/licenses/lgpl.html" target="_blank">LGPLv3 License</a>.
+Developed as open-source project and can be used freely under the scope of <a href="http://www.gnu.org/licenses/lgpl.html" target="_blank">LGPLv3 License</a>.
 
 See more <a href="https://rawgit.com/nervatura/nervatura/master/views/default/licenses_text.html" target="_blank">Nervatura Framework License Agreement</a>
