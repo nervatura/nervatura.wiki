@@ -147,10 +147,14 @@ _*Backup with the FIELDVALUE (cross-references fields)_
 ***
 
 ###Objects relations
-_1. picture: A possible relational database plan of NOM objects._
+_1. picture: Document type (transtype) relations._
+
+[[https://github.com/nervatura/nervatura/blob/master/public/images/trans.png|width=600px|height=460px]]
+
+_2. picture: A possible relational database plan of NOM objects._
 
 [[https://github.com/nervatura/nervatura/blob/master/public/images/nom_rel.png|width=897px|height=870px]]
 
-_2. picture: A possible relational database plan of user interface objects._
+_3. picture: A possible relational database plan of user interface objects._
 
 [[https://github.com/nervatura/nervatura/blob/master/public/images/nom_uio.png|width=564px|height=427px]]
