@@ -99,7 +99,7 @@ The objects of rights management, logging and other options:
 ####9. User interface objects
 These objects **are not parts of the object model**, they are not needed for recording the workflow data. However certain applications to ensure their own operation might require data storage possibilities.
 
-_These objects are not or not fully supported by the functions of NDI, though they are available through the Nervatura Programming Interface (NPI). Nervatura Web Client (NWC) also uses some of them._
+_These objects are not or not fully supported by the functions of NDI, though they are available through the Nervatura Programming Interface (NPI)._
 
 Storage of data of Reports:
 **UI_REPORT, UI_REPORTSOURCES, UI_REPORTFIELDS**
