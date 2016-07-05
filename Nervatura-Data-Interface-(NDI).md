@@ -4,7 +4,7 @@ Potential utilization area for example: creating backups, data migration, sendin
 
 Main advantages and specifics of usage:
 
-* The structure of functions is tracking the logic of workflow management, it’s not necessary to recognize and understand the data storage principles and exact structure of the database.
+* The structure of functions follows the logic of workflow management, it’s not necessary to know and understand the data storage principles and exact structure of the database.
 * The functions can easily be called from anywhere with any device or programming language embedded in http requests which are optionally encoded and encrypted.
 * Several format types can be called as results of queries such as html, json, xml, csv.
 * Update for functions is centrally provided in case of potential database changes, also backward compatibility is assured. It makes it easy to maintain the automated tasks as no further resources are needed for updates.
