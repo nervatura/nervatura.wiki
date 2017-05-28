@@ -6,6 +6,6 @@ The **NAS** is based on the <a href="http://expressjs.com/" target="_blank">Expr
 
 The Admin graphical user interface (NAS ADMIN) is part of **NAS** project. For instance it can be used for setting of certain user rights or database accesses. Remote access to this could be limited because of safety reasons.
 
-####For more information and examples:
+#### For more information and examples:
 
 <a href="https://rawgit.com/nervatura/nervatura/master/views/docs/nas.html" target="_blank"><b>Nervatura Admin Guide</b></a>
