@@ -4,7 +4,7 @@ With its help we can send and receive data without knowing the exact location an
 
 It uses <a href="http://en.wikipedia.org/wiki/JSON-RPC" target="_blank">JSON</a> coding which can be easily changed in case of need for other types. It has been destined to easily and quickly create – primarily client-side, secondary server-side – applications in all kinds of programming languages on any devices.
 
-####For more information and examples:
+#### For more information and examples:
 
 <a href="https://rawgit.com/nervatura/nervatura/master/views/docs/npi.html" target="_blank"><b>Nervatura Programming Interface</b></a>
 
