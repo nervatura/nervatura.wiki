@@ -1,4 +1,4 @@
-###Overview
+### Overview
 It is a general **open-data model**, which can store all information generated in the operation of a usual corporation. This covers all manufacturer, retailer and service companies (or governmental units) where the business operation can be defined and described within a **GOODS** (items, services to be sold, provided) – **CLIENT** (the recipient of goods) - **RESOURCE** (assets used to produce the goods) triangle.
 
 >The open-data principle regulates the access to our business data. The point is the logic of the data storage. It means that the data are defined for storage so, that those are compliant with an open data-model which could be accessed and interpreted by anyone. It doesn't concern the physical storage of the data, that can be implemented according to one's needs. However it should ensure that data can be managed safely according to published description. Retrieving, new data creation, possibility to export the entire data structure should be provided.
@@ -15,14 +15,14 @@ The data model is independent from data storage layer. The data storage can be i
 
 ***
 
-###Objects
+### Objects
 Such **pre-defined functional roles** which can have any type of attributs, events can be attached to them as well as their elements can be attached to elements of other objects.
 
 [[https://github.com/nervatura/nervatura/blob/master/public/images/nom.png|width=325px|height=259px]]
 
 ***
 
-####1. Base objects
+#### 1. Base objects
 **CUSTOMER** - all external partners of the company, including the buyer, consumer and supplier side
 
 **PRODUCT** - all raw materials, semi-finished and end-products that are related to our activity (as customer or vendor), produced by us as a manufacturer or offered as service
@@ -31,7 +31,7 @@ Such **pre-defined functional roles** which can have any type of attributs, even
 
 ***
 
-####2. Features
+#### 2. Features
 All data that **describe a given object**, we want to attach to it as information. Some of them are pre-defined but further ones can freely be defined for any of the objects.
 
 _When using the Nervatura Data Interface (NDI) a feature of an object which has not existed before- is automatically generated when the first value is given. If we create a new feature in this way then its type is unidentifiable thus it will be automatically text. However by defining the exact type of certain features, we could easily ensure that the stored data is correct._
@@ -44,14 +44,14 @@ Through the **FIELDVALUE** object every defined feature of the elements of all o
 
 ***
 
-####3. Events
+#### 3. Events
 **Extended object features, usually connected to a time or an interval.** With the help of events we can make the static features of an object into dynamic so the feature of a given component is able to take various values at different times. An event can also be valid for a period of time, so having a start and an end date. Optional number of supplementary data of a given object can be attached to it, and it can be grouped as well.
 
 We can manage the events through the **EVENT** object. Beside the base object we can also assign events to projects.
 
 ***
 
-####4. Transaction
+#### 4. Transaction
 Transaction **is such a sort of event to which at least two base objects are joined.**
 
 An event is always attached to a given object. As a further event feature another base object can be specified but it's just an optional additional data in this case.
@@ -65,7 +65,7 @@ The object of transactions is the **TRANS** which contains the main data of tran
 
 ***
 
-####5. Relations
+#### 5. Relations
 There are several possibilities to link single objects. Usually the object has the possibility of applying the one to one relation by default, if it is required so by its type. In case of need the additional data pointing to the proper type of object can also be generated at any time.
 For example we can set a customer type feature for CUSTOMER object wherewith we can link a given customer to another customer. With the same method one to many relations can also be set, so in this case we can also link our customer to some other customers. 
 
@@ -74,7 +74,7 @@ If any linked customer is also linked to an other customer it results in a many 
 
 ***
 
-####6. Group settings
+#### 6. Group settings
 Several options are available for grouping the objects. Using supplementary data, further to data storage opportunities allows also grouping to a certain degree.
 
 In the **GROUPS** object we can create groups by object types. If needed, further features can be defined for these groups. These can then be used for assignments of pre-defined values on a given object (for example type options), but through LINK object can also be used for creating classical one to many groups (for example customer or product groups).
@@ -83,7 +83,7 @@ Actually the **PROJECT** object can be interpreted as the extension of GROUPS ob
 
 ***
 
-####7. Complex data types
+#### 7. Complex data types
 When adding features to objects in some cases complex data feature setting is needed. Essentially **these are such sub objects which possess own features**. For example if we want to add address data to a customer then by setting the address we can give the city, the zip code or the name of the street as well.
 
 Some complex data types can be linked not only to a single object but the same element can also be attached to many others. In some of them it is possible to define further additional data.
@@ -96,13 +96,13 @@ One to one linked sub objects:
 
 ***
 
-####8. Other objects
+#### 8. Other objects
 The objects of rights management, logging and other options:
 **LOG, NUMBERDEF**
 
 ***
 
-####9. User interface objects
+#### 9. User interface objects
 These objects **are not part of the object model**, they are not needed for recording the workflow data. However certain applications to ensure their own operation might require data storage possibilities.
 
 _These objects are not or not fully supported by the functions of NDI, though they are available through the Nervatura Programming Interface (NPI)._
@@ -124,7 +124,7 @@ Printing:
 
 ***
 
-###Relations pyramid
+### Relations pyramid
 _For safe backup and restore go from top to the bottom._
 
 | Level | | Additional data | Objects |
@@ -152,7 +152,7 @@ _*Backup with the FIELDVALUE (cross-references fields)_
 
 ***
 
-###Objects relations
+### Objects relations
 _1. picture: Document type (transtype) relations._
 
 [[https://github.com/nervatura/nervatura/blob/master/public/images/trans.png|width=600px|height=494px]]
