@@ -11,7 +11,7 @@ Main advantages and specifics of usage:
 * During entering new data, the <b>NOM</b> object attribute -which has not existed before- is automatically generated when the first value is given.
 * With **NDI** data integrity problems can be avoided when inserting or updating data, which means the queried information is certainly composed well and the uploaded data stored properly. The built-in rule system also indicates the logical errors.
 
-####For more information and examples:
+#### For more information and examples:
 
 <a href="https://rawgit.com/nervatura/nervatura/master/views/docs/ndi.html" target="_blank"><b>Nervatura Data Interface</b></a>
 
