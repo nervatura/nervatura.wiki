@@ -15,7 +15,7 @@ any (client or server-side) python and html5 (in-browser) programs
 * **Server-side printing support:**<br> 
 Windows, Linux (CUPS) and cloud (Google Cloud Print and email)
 
-####For more information and examples:
+#### For more information and examples:
 
 <a href="https://rawgit.com/nervatura/nervatura/master/views/docs/report.html" target="_blank"><b>Nervatura Report</b></a>
 
