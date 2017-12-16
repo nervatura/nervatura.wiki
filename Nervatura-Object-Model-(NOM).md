@@ -36,7 +36,7 @@ All data that **describe a given object**, we want to attach to it as informatio
 
 _When using the Nervatura Data Interface (NDI) a feature of an object which has not existed before- is automatically generated when the first value is given. If we create a new feature in this way then its type is unidentifiable thus it will be automatically text. However by defining the exact type of certain features, we could easily ensure that the stored data is correct._
 
-By using the **DEFFIELD** object we can define data storage features for other objects. Besides the classical data types (bool, integer, float, date, string, notes) these can contain list of values (valuelist), url links (urlink) or references to concrete items of other objects (customer, product, tool, employee, etc.).
+By using the **DEFFIELD** object we can define data storage features for other objects. Besides the classical data types (bool, integer, float, date, time, string, notes) these can contain list of values (valuelist), url links (urlink) or references to concrete items of other objects (customer, product, tool, employee, etc.).
 
 _When using NDI, values of features defined in this way can be for the objects' elements with the name of the feature and can be queried as well._
 
