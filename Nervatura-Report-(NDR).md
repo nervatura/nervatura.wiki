@@ -1,17 +1,15 @@
-Client and server-side data representation.
+Client/server side JavaScript PDF generation library for Node and the browser.
 
 * **Client/server side:**<br>
-PDF printing in pure **JavaScript** (using the library <a href="https://github.com/MrRio/jsPDF" target="_blank">jsPDF</a>) and **Python** (using the library <a href="http://www.github.com/reingart/pyfpdf/" target="_blank">Pypdf</a>)
+PDF printing in pure JavaScript - using the [jsPDF](https://github.com/MrRio/jsPDF) (browser) and [PDFKit](https://github.com/foliojs/pdfkit) (Node.js) librariess
 * **Fully declarative:**<br>
 can be easily modified and used for relative layout (no need to specify the x and y coordinates)
 * **Powerful layout engine:**<br> 
 row, datagrid, column, cell, image, separator, html, barcode, hline, vgap elements
 * **Many types of declaration:**<br> 
-XML, JSON, Javascript or Python languages
+XML, JSON, Javascript
 * **Several output options:**<br> 
-PDF, XML, JSON, HTML
-* **Can be used independently:**<br> 
-any (client or server-side) python and html5 (in-browser) programs
+PDF, XML
 * **Server-side printing support:**<br> 
 Windows, Linux (CUPS) and cloud (Google Cloud Print and email)
 
