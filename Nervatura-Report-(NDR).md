@@ -15,6 +15,8 @@ Windows, Linux (CUPS) and cloud (Google Cloud Print and email)
 
 #### For more information and examples:
 
-<a href="https://rawgit.com/nervatura/nervatura/master/views/docs/report.html" target="_blank"><b>Nervatura Report</b></a>
+[Report API](https://htmlpreview.github.io/?https://github.com/nervatura/nervatura-report/blob/master/docs/report.html)
+
+[Nervatura Report](https://github.com/nervatura/nervatura-report)
 
 **Client and server-side DEMO**
