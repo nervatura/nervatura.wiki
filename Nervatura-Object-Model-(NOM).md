@@ -157,4 +157,4 @@ _2. picture: A possible relational database plan of NOM objects._
 
 _3. picture: A possible relational database plan of user interface objects._
 
-[[https://github.com/nervatura/nervatura/blob/master/public/images/nom_uio.png|width=564px|height=427px]]
+[[https://github.com/nervatura/nervatura/blob/master/home/static/images/nom_uio.svg|width=564px|height=427px]]
