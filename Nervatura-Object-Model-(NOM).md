@@ -18,7 +18,7 @@ The data model is independent from data storage layer. The data storage can be i
 ### Objects
 Such **pre-defined functional roles** which can have any type of attributs, events can be attached to them as well as their elements can be attached to elements of other objects.
 
-[[https://github.com/nervatura/nervatura/blob/master/home/static/images/nom.png|width=325px|height=259px]]
+[[https://github.com/nervatura/nervatura/blob/master/home/static/images/nom.svg|width=325px|height=259px]]
 
 ***
 
